@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Us - Stay & Savor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1>Stay & Savor</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guest.html">Stays</a></li>
+                <li><a href="meals.html">Meals</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="chatbot-container">
+            <div class="chat-box">
+                <div class="chat-header">
+                    <h3>Stay & Savor Support</h3>
+                    <p>Ask us anything!</p>
+                </div>
+                <div id="chatMessages" class="chat-messages">
+                    <div class="message bot-message">
+                        <p>Hello! 👋 How can I help you today? You can ask me about stays, meals, bookings, or anything else!</p>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="userInput" placeholder="Type your message...">
+                    <button id="sendBtn" class="btn btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Stay & Savor. All rights reserved.</p>
+    </footer>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

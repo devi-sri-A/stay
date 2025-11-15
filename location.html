@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Us - Stay & Savor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <style>
+        #map { height: 500px; width: 100%; border-radius: 8px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1>Stay & Savor</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guest.html">Stays</a></li>
+                <li><a href="meals.html">Meals</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="location-section">
+            <h2>Find Us</h2>
+            <p>Your current location will be shown on the map below</p>
+            
+            <div class="location-info">
+                <p><strong>Latitude:</strong> <span id="latitude">Detecting...</span></p>
+                <p><strong>Longitude:</strong> <span id="longitude">Detecting...</span></p>
+                <button id="getLocationBtn" class="btn btn-secondary">Get My Location</button>
+            </div>
+
+            <div id="map"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Stay & Savor. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Stay & Savor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1>Stay & Savor</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="auth-form-container">
+            <div class="form-card">
+                <h2>Create Your Account</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="registerName">Full Name</label>
+                        <input type="text" id="registerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail">Email</label>
+                        <input type="email" id="registerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Password</label>
+                        <input type="password" id="registerPassword" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerRole">Account Type</label>
+                        <select id="registerRole" required>
+                            <option value="guest">Guest (Browse Stays & Meals)</option>
+                            <option value="host">Host (List Your Stays & Meals)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Register</button>
+                </form>
+                <p class="auth-link">Already have an account? <a href="login.html">Login here</a></p>
+                <div id="registerMessage" class="message"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Stay & Savor. All rights reserved.</p>
+    </footer>
+
+    <script src="firebase.js"></script>
+    <script src="register.js"></script>
+
+</body>
+</html>

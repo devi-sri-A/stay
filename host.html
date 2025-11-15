@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Host Dashboard - Stay & Savor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <h1>Stay & Savor</h1>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="host.html" class="active">My Listings</a></li>
+                <li><a href="add-listing.html">Add New Listing</a></li>
+                <li><a href="#" id="logoutLink">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="host-dashboard">
+            <h2>My Listings</h2>
+            
+            <div class="action-buttons">
+                <a href="add-listing.html" class="btn btn-primary">+ Add New Listing</a>
+            </div>
+
+            <div id="hostListingsContainer" class="listings-grid">
+                <p>Loading your listings...</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Edit Listing Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Edit Listing</h3>
+            <form id="editListingForm">
+                <div class="form-group">
+                    <label for="editTitle">Title</label>
+                    <input type="text" id="editTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="editDescription">Description</label>
+                    <textarea id="editDescription" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="editPrice">Price (per night/serving)</label>
+                    <input type="number" id="editPrice" required>
+                </div>
+                <div class="form-group">
+                    <label for="editLocation">Location</label>
+                    <input type="text" id="editLocation" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Update Listing</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Stay & Savor. All rights reserved.</p>
+    </footer>
+
+    <script src="firebase.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
